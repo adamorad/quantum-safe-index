@@ -1,6 +1,6 @@
 # Quantum-Safe Index
 
-**45 of 50 popular website platforms already use quantum-safe (hybrid ML-KEM) encryption.** Scan of 50 website builders, stores, web hosts, cloud hosts and CDNs on 2026-12-04, refreshed monthly.
+**45 of 50 popular website platforms already use quantum-safe (hybrid ML-KEM) encryption.** Scan of 50 website builders, stores, web hosts, cloud hosts and CDNs on 2026-12-07, refreshed monthly.
 
 Live, plain-words version: [quanready.com/quantum-safe-index](https://quanready.com/quantum-safe-index). Check your own site free: [quanready.com](https://quanready.com/#scan).
 
@@ -13,7 +13,7 @@ Live, plain-words version: [quanready.com/quantum-safe-index](https://quanready.
 
 Columns: `status` (Protected, Protected one small leftover, Not yet, Could not check), `pqGroup` (the hybrid key exchange agreed, e.g. X25519MLKEM768), `tls13`, `legacy` (TLS 1.0/1.1 still accepted), `grade` and `score` (QuanReady's 0-100 score), `cert` (certificate key), `checked` (`customer` = a live customer site on the platform, `company` = the company's own site).
 
-## Results (2026-12-04)
+## Results (2026-12-07)
 
 ### Website builders
 
